@@ -2,44 +2,51 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   xmlns:dc="http://purl.org/dc/elements/1.1/"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    sodipodi:docname="zotero.svg"
-   inkscape:version="0.92.2 (5c3e80d, 2017-08-06)"
+   inkscape:version="1.3.2 (091e20ef0f, 2023-11-25)"
    version="1.1"
    id="svg2"
    viewBox="0 0 256 256"
    height="256"
-   width="256">
+   width="256"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
   <sodipodi:namedview
      inkscape:window-maximized="1"
      inkscape:window-y="0"
      inkscape:window-x="0"
-     inkscape:window-height="1054"
+     inkscape:window-height="1168"
      inkscape:window-width="1920"
      units="px"
      showgrid="true"
      inkscape:current-layer="layer1"
      inkscape:document-units="px"
-     inkscape:cy="128"
+     inkscape:cy="94.550053"
      inkscape:cx="128"
-     inkscape:zoom="3.3359375"
+     inkscape:zoom="3.7070312"
      inkscape:pageshadow="2"
      inkscape:pageopacity="0.0"
      borderopacity="1.0"
      bordercolor="#666666"
      pagecolor="#ffffff"
-     id="base">
+     id="base"
+     inkscape:showpageshadow="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050">
     <inkscape:grid
        spacingy="5"
        spacingx="5"
        id="grid4168"
-       type="xygrid" />
+       type="xygrid"
+       originx="0"
+       originy="0"
+       units="px"
+       visible="true" />
   </sodipodi:namedview>
   <defs
      id="defs4">
@@ -245,85 +252,41 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(0,-796.36216)">
-    <circle
-       r="128"
-       cy="924.36218"
-       cx="128"
+    <path
+       id="path1"
+       style="fill:#8b1616;fill-opacity:1;stroke:none;stroke-width:10;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.258824"
+       sodipodi:type="arc"
+       sodipodi:cx="128"
+       sodipodi:cy="-924.36218"
+       sodipodi:rx="128"
+       sodipodi:ry="128"
+       sodipodi:start="0"
+       sodipodi:end="3.1415927"
+       sodipodi:arc-type="slice"
+       d="m 256,-924.36218 a 128,128 0 0 1 -64,110.85125 128,128 0 0 1 -128.000003,0 A 128,128 0 0 1 0,-924.36218 h 128 z"
+       transform="scale(1,-1)" />
+    <path
        id="path4152"
-       style="fill:#c42626;fill-opacity:1;stroke:none;stroke-width:10;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.25882353" />
-    <g
-       id="text922"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:192px;line-height:25px;font-family:sans-serif;-inkscape-font-specification:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#8b1616;fill-opacity:1;stroke:none"
-       aria-label="Z"
-       clip-path="url(#clipPath1102-3)"
-       transform="translate(0,-4.5234374e-5)">
-      <g
-         id="g1015"
-         style="fill:#8b1616;fill-opacity:1">
-        <g
-           id="g1012"
-           style="fill:#8b1616;fill-opacity:1">
-          <path
-             id="path994"
-             d="M 69.171875,854.37781 H 179.14062 L 37.719264,995.79917 H -72.249481 Z"
-             inkscape:connector-curvature="0"
-             style="fill:#8b1616;fill-opacity:1" />
-          <path
-             id="path996"
-             d="m 179.14062,854.37781 v 14.4375 L 37.719264,1010.2367 v -14.43753 z"
-             inkscape:connector-curvature="0"
-             style="fill:#8b1616;fill-opacity:1" />
-          <path
-             id="path998"
-             d="M 179.14062,868.81531 90.640625,978.40906 -50.780731,1119.8304 37.719264,1010.2367 Z"
-             inkscape:connector-curvature="0"
-             style="fill:#8b1616;fill-opacity:1" />
-          <path
-             id="path1000"
-             d="M 90.640625,978.40906 H 181.29687 L 39.875514,1119.8304 h -90.656245 z"
-             inkscape:connector-curvature="0"
-             style="fill:#8b1616;fill-opacity:1" />
-          <path
-             id="path1002"
-             d="m 181.29687,978.40906 v 15.9375 L 39.875514,1135.7679 v -15.9375 z"
-             inkscape:connector-curvature="0"
-             style="fill:#8b1616;fill-opacity:1" />
-          <path
-             id="path1004"
-             d="M 181.29687,994.34656 H 67.015625 L -74.405731,1135.7679 H 39.875514 Z"
-             inkscape:connector-curvature="0"
-             style="fill:#8b1616;fill-opacity:1" />
-          <path
-             id="path1006"
-             d="m 67.015625,994.34656 v -14.4375 L -74.405731,1121.3304 v 14.4375 z"
-             inkscape:connector-curvature="0"
-             style="fill:#8b1616;fill-opacity:1" />
-          <path
-             id="path1008"
-             d="M 67.015625,979.90906 155.51562,870.31531 14.094264,1011.7367 -74.405731,1121.3304 Z"
-             inkscape:connector-curvature="0"
-             style="fill:#8b1616;fill-opacity:1" />
-          <path
-             id="path1010"
-             d="M 155.51562,870.31531 H 69.171875 L -72.249481,1011.7367 h 86.343745 z"
-             inkscape:connector-curvature="0"
-             style="fill:#8b1616;fill-opacity:1" />
-        </g>
-        <path
-           id="path924"
-           d="M 69.171875,854.37781 H 179.14062 v 14.4375 L 90.640625,978.40906 h 90.656245 v 15.9375 H 67.015625 v -14.4375 L 155.51562,870.31531 H 69.171875 Z"
-           inkscape:connector-curvature="0"
-           style="fill:#8b1616;fill-opacity:1" />
-      </g>
-    </g>
-    <g
-       aria-label="Z"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:192px;line-height:25px;font-family:sans-serif;-inkscape-font-specification:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none"
-       id="text918">
-      <path
-         d="M 69.171875,854.37781 H 179.14062 v 14.4375 L 90.640625,978.40906 h 90.656245 v 15.9375 H 67.015625 v -14.4375 L 155.51562,870.31531 H 69.171875 Z"
-         style=""
-         id="path866" />
-    </g>
+       style="fill:#c42626;fill-opacity:1;stroke:none;stroke-width:10;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.258824"
+       sodipodi:type="arc"
+       sodipodi:cx="128"
+       sodipodi:cy="924.36218"
+       sodipodi:rx="128"
+       sodipodi:ry="128"
+       sodipodi:start="0"
+       sodipodi:end="3.1415927"
+       sodipodi:arc-type="slice"
+       d="m 256,924.36218 a 128,128 0 0 1 -64,110.85122 128,128 0 0 1 -128.000003,0 A 128,128 0 0 1 0,924.36218 h 128 z" />
+    <text
+       xml:space="preserve"
+       style="font-size:192px;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans';fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:3.77953;stroke-opacity:1"
+       x="69.265625"
+       y="990.40906"
+       id="text1"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         x="69.265625"
+         y="990.40906"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans Bold'">Z</tspan></text>
   </g>
 </svg>

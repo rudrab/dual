@@ -2,44 +2,51 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   xmlns:dc="http://purl.org/dc/elements/1.1/"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    sodipodi:docname="paraview.svg"
-   inkscape:version="0.91 r13725"
+   inkscape:version="1.3.2 (091e20ef0f, 2023-11-25)"
    version="1.1"
    id="svg2"
    viewBox="0 0 256 256"
    height="256"
-   width="256">
+   width="256"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
   <sodipodi:namedview
      inkscape:window-maximized="1"
      inkscape:window-y="0"
      inkscape:window-x="0"
-     inkscape:window-height="1054"
+     inkscape:window-height="1168"
      inkscape:window-width="1920"
      units="px"
      showgrid="true"
      inkscape:current-layer="layer1"
      inkscape:document-units="px"
-     inkscape:cy="128"
-     inkscape:cx="128"
-     inkscape:zoom="3.3632812"
+     inkscape:cy="127.95122"
+     inkscape:cx="14.29524"
+     inkscape:zoom="2.8331108"
      inkscape:pageshadow="2"
      inkscape:pageopacity="0.0"
      borderopacity="1.0"
      bordercolor="#666666"
      pagecolor="#ffffff"
-     id="base">
+     id="base"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1">
     <inkscape:grid
        type="xygrid"
        id="grid4168"
        spacingx="5"
-       spacingy="5" />
+       spacingy="5"
+       originx="0"
+       originy="0"
+       units="px"
+       visible="true" />
   </sodipodi:namedview>
   <defs
      id="defs4">
@@ -185,155 +192,42 @@
      id="layer1"
      inkscape:groupmode="layer"
      inkscape:label="Layer 1">
-    <circle
-       style="fill:#dedede;fill-opacity:1;stroke:none;stroke-width:10;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.25882353"
+    <path
+       style="fill:#939393;fill-opacity:1;stroke:none;stroke-width:10;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.258824"
+       id="path1"
+       sodipodi:type="arc"
+       sodipodi:cx="128"
+       sodipodi:cy="-924.36218"
+       sodipodi:rx="128"
+       sodipodi:ry="128"
+       sodipodi:start="0"
+       sodipodi:end="3.1415927"
+       sodipodi:arc-type="slice"
+       d="m 256,-924.36218 a 128,128 0 0 1 -64,110.85125 128,128 0 0 1 -128.000003,0 A 128,128 0 0 1 0,-924.36218 h 128 z"
+       transform="scale(1,-1)" />
+    <path
+       style="fill:#dedede;fill-opacity:1;stroke:none;stroke-width:10;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.258824"
        id="path4152"
-       cx="128"
-       cy="924.36218"
-       r="128" />
+       sodipodi:type="arc"
+       sodipodi:cx="128"
+       sodipodi:cy="924.36218"
+       sodipodi:rx="128"
+       sodipodi:ry="128"
+       sodipodi:start="0"
+       sodipodi:end="3.1415927"
+       sodipodi:arc-type="slice"
+       d="m 256,924.36218 a 128,128 0 0 1 -64,110.85122 128,128 0 0 1 -128.000003,0 A 128,128 0 0 1 0,924.36218 h 128 z" />
     <text
-       sodipodi:linespacing="125%"
        id="text4914"
        y="927.36218"
        x="120"
-       style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="font-style:normal;font-weight:normal;line-height:0%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        xml:space="preserve"><tspan
          y="927.36218"
          x="120"
          id="tspan4916"
-         sodipodi:role="line" /></text>
-    <g
-       id="g4235"
-       transform="matrix(1.9330951,0,0,1.9330951,-116.02906,-851.33688)"
-       clip-path="url(#clipPath4404)"
-       style="fill:#939393;fill-opacity:1">
-      <g
-         id="g4280"
-         style="fill:#939393;fill-opacity:1">
-        <g
-           id="g4282"
-           style="fill:#939393;fill-opacity:1">
-          <path
-             id="path4284"
-             d="M80.973286 949.83767C80.121176 949.83767 84.151866 935.46431 88.036796 920.77892L-53.3845602373 1062.20027624C-57.2694902373 1076.88566624 -61.3001802373 1091.25902624 -60.4480702373 1091.25902624Z"
-             style="fill:#939393;fill-opacity:1" />
-          <path
-             id="path4286"
-             d="M88.036796 920.77892C91.921716 906.09353 95.539066 892.39071 96.075336 890.32821L-45.3460202373 1031.74956624C-45.8822902373 1033.81206624 -49.4996402373 1047.51488624 -53.3845602373 1062.20027624Z"
-             style="fill:#939393;fill-opacity:1" />
-          <path
-             id="path4288"
-             d="M96.075336 890.32821L97.050376 887.1691L-44.3709802373 1028.59045624L-45.3460202373 1031.74956624Z"
-             style="fill:#939393;fill-opacity:1" />
-          <path
-             id="path4290"
-             d="M97.050376 887.1691L107.51183 887.1691L-33.9095262373 1028.59045624L-44.3709802373 1028.59045624Z"
-             style="fill:#939393;fill-opacity:1" />
-          <path
-             id="path4292"
-             d="M107.51183 887.1691L117.97941 887.1691L-23.4419462373 1028.59045624L-33.9095262373 1028.59045624Z"
-             style="fill:#939393;fill-opacity:1" />
-          <path
-             id="path4294"
-             d="M117.97941 887.1691C117.98241 887.5816 114.28348 902.14071 109.75874 919.32821L-31.6626162373 1060.74956624C-27.1378762373 1043.56206624 -23.4389462373 1029.00295624 -23.4419462373 1028.59045624Z"
-             style="fill:#939393;fill-opacity:1" />
-          <path
-             id="path4296"
-             d="M109.75874 919.32821L101.53193 949.83767L-39.8894262373 1091.25902624L-31.6626162373 1060.74956624Z"
-             style="fill:#939393;fill-opacity:1" />
-          <path
-             id="path4298"
-             d="M101.53193 949.83767L91.252606 949.83767L-50.1687502373 1091.25902624L-39.8894262373 1091.25902624Z"
-             style="fill:#939393;fill-opacity:1" />
-        </g>
-        <path
-           id="path4237"
-           d="m 80.973286,949.83767 c -0.85211,0 3.17858,-14.37336 7.06351,-29.05875 3.88492,-14.68539 7.50227,-28.38821 8.03854,-30.45071 l 0.97504,-3.15911 10.461454,0 10.46758,0 c 0.003,0.4125 -3.69593,14.97161 -8.22067,32.15911 l -8.22681,30.50946 -10.279324,0 z"
-           style="fill:#939393;fill-opacity:1"
-           inkscape:connector-curvature="0"
-           sodipodi:nodetypes="ssscccsccs" />
-      </g>
-      <g
-         id="g4301"
-         style="fill:#939393;fill-opacity:1">
-        <g
-           id="g4303"
-           style="fill:#939393;fill-opacity:1">
-          <path
-             id="path4305"
-             d="M133.95986 949.83767L142.18004 917.82821L0.758683762691 1059.24956624L-7.46149623731 1091.25902624Z"
-             style="fill:#939393;fill-opacity:1" />
-          <path
-             id="path4307"
-             d="M142.18004 917.82821L150.41365 887.1691L8.99229376269 1028.59045624L0.758683762691 1059.24956624Z"
-             style="fill:#939393;fill-opacity:1" />
-          <path
-             id="path4309"
-             d="M150.41365 887.1691L161.16209 887.1691L19.7407337627 1028.59045624L8.99229376269 1028.59045624Z"
-             style="fill:#939393;fill-opacity:1" />
-          <path
-             id="path4311"
-             d="M161.16209 887.1691L171.47273 887.1691L30.0513737627 1028.59045624L19.7407337627 1028.59045624Z"
-             style="fill:#939393;fill-opacity:1" />
-          <path
-             id="path4313"
-             d="M171.47273 887.1691L154.97329 949.83767L13.5519337627 1091.25902624L30.0513737627 1028.59045624Z"
-             style="fill:#939393;fill-opacity:1" />
-        </g>
-        <path
-           id="path4241"
-           d="m 133.95986,949.83767 8.22018,-32.00946 8.23361,-30.65911 10.74844,0 10.31064,0 -16.49944,62.66857 z"
-           style="fill:#939393;fill-opacity:1"
-           inkscape:connector-curvature="0"
-           sodipodi:nodetypes="ccccccc" />
-      </g>
-      <g
-         id="g4316"
-         style="fill:#939393;fill-opacity:1">
-        <g
-           id="g4318"
-           style="fill:#939393;fill-opacity:1">
-          <path
-             id="path4320"
-             d="M115.95414 916.13272L123.62004 887.1691L-17.8013162373 1028.59045624L-25.4672162373 1057.55407624Z"
-             style="fill:#939393;fill-opacity:1" />
-          <path
-             id="path4322"
-             d="M123.62004 887.1691L134.32428 887.1691L-7.09707623731 1028.59045624L-17.8013162373 1028.59045624Z"
-             style="fill:#939393;fill-opacity:1" />
-          <path
-             id="path4324"
-             d="M134.32428 887.1691L145.02852 887.1691L3.60716376269 1028.59045624L-7.09707623731 1028.59045624Z"
-             style="fill:#939393;fill-opacity:1" />
-          <path
-             id="path4326"
-             d="M145.02852 887.1691L144.33233 889.2941L2.91097376269 1030.71545624L3.60716376269 1028.59045624Z"
-             style="fill:#939393;fill-opacity:1" />
-          <path
-             id="path4328"
-             d="M144.33233 889.2941C143.84091 890.79406 140.18107 905.12821 135.9582 921.07821L-5.46315623731 1062.49956624C-1.24028623731 1046.54956624 2.41955376269 1032.21541624 2.91097376269 1030.71545624Z"
-             style="fill:#939393;fill-opacity:1" />
-          <path
-             id="path4330"
-             d="M135.9582 921.07821L128.28025 949.83767L-13.1411062373 1091.25902624L-5.46315623731 1062.49956624Z"
-             style="fill:#939393;fill-opacity:1" />
-          <path
-             id="path4332"
-             d="M128.28025 949.83767L117.59916 949.83767L-23.8221962373 1091.25902624L-13.1411062373 1091.25902624Z"
-             style="fill:#939393;fill-opacity:1" />
-          <path
-             id="path4334"
-             d="M117.59916 949.83767L106.91806 949.83767L-34.5032962373 1091.25902624L-23.8221962373 1091.25902624Z"
-             style="fill:#939393;fill-opacity:1" />
-        </g>
-        <path
-           id="path4239"
-           d="m 115.95414,916.13272 7.6659,-28.96362 10.70424,0 10.70424,0 -0.69619,2.125 c -0.49142,1.49996 -4.15126,15.83411 -8.37413,31.78411 l -7.67795,28.75946 -10.68109,0 -10.6811,0 z"
-           style="fill:#939393;fill-opacity:1"
-           inkscape:connector-curvature="0"
-           sodipodi:nodetypes="ccccsscccc" />
-      </g>
-    </g>
+         sodipodi:role="line"
+         style="font-size:40px;line-height:1.25"> </tspan></text>
     <g
        transform="matrix(1.9330951,0,0,1.9330951,-116.02906,-851.33688)"
        id="g4230">

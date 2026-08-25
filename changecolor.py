@@ -39,12 +39,13 @@ def denv():
 
 
 def color():
-  print("Now choose your favourite color scheme")
+  print("Now choose your favourite color scheme:")
   print("1:" + '\x1b[1;48;2;80;200;120m' + "  Emerald  " + '\x1b[0m')
   print("2:" + '\x1b[1;48;2;230;91;0m' + "  Garnet   " + '\x1b[0m')
   print("3:" + '\x1b[1;48;2;231;34;52m' + "   Ruby    " + '\x1b[0m')
   print("4:" + '\x1b[1;48;2;79;142;241m' + " Sapphire  " + '\x1b[0m [Default]')
   print("5:" + '\x1b[1;48;2;44;202;255m' + " Torquiose " + '\x1b[0m')
+  print("6:" + '\x1b[1;48;2;55;71;79m' + " Spinel " + '\x1b[0m')
   print("9:" + 'Square')
   name = int(input("Enter 1/2/3 etc to choose your color scheme:"))
   scheme = ""
@@ -58,6 +59,8 @@ def color():
     scheme = "sapphire"
   elif name == 5:
     scheme = "turquoise"
+  elif name == 6:
+    scheme = "bg"
   elif name == 9:
     scheme = "square"
   else:
@@ -69,7 +72,7 @@ def color():
 
 
 def ops():
-  print("Application button as distribution logo")
+  print("Application button as distribution logo: ")
   print("1: Arch")
   print("2: Elementary")
   print("3: Fedora [Default]")

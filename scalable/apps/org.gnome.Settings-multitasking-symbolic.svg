@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   height="256"
+   viewBox="0 0 256 256"
+   width="256"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="org.gnome.Settings-multitasking-symbolic.svg"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="2.2070312"
+     inkscape:cx="127.77345"
+     inkscape:cy="128"
+     inkscape:window-width="1493"
+     inkscape:window-height="766"
+     inkscape:window-x="141"
+     inkscape:window-y="141"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg1" />
+  <path
+     id="path2"
+     style="fill:#0094cc;fill-opacity:0.980392;stroke-width:2.48701"
+     d="M 128 0 A 128 128 0 0 0 0 128 A 128 128 0 0 0 128 256 A 128 128 0 0 0 256 128 A 128 128 0 0 0 128 0 z M 105.5 38 L 150.5 38 C 169.00094 38 184.25 53.249059 184.25 71.75 L 184.25 184.25 C 184.25 202.75094 169.00094 218 150.5 218 L 105.5 218 C 86.998939 218 71.75 202.75094 71.75 184.25 L 71.75 71.75 C 71.75 53.249059 86.998939 38 105.5 38 z M 105.5 60.5 C 99.083906 60.5 94.25 65.334016 94.25 71.75 L 94.25 184.25 C 94.25 190.66598 99.083906 195.5 105.5 195.5 L 150.5 195.5 C 156.91598 195.5 161.75 190.66598 161.75 184.25 L 161.75 71.75 C 161.75 65.334016 156.91598 60.5 150.5 60.5 L 105.5 60.5 z M 49.25 71.75 C 55.490144 71.75 60.5 76.759746 60.5 83 L 60.5 173 C 60.5 179.24025 55.490144 184.25 49.25 184.25 C 43.009746 184.25 38 179.24025 38 173 L 38 83 C 38 76.759746 43.009746 71.75 49.25 71.75 z M 206.75 71.75 C 212.99014 71.75 218 76.759746 218 83 L 218 173 C 218 179.24025 212.99014 184.25 206.75 184.25 C 200.50975 184.25 195.5 179.24025 195.5 173 L 195.5 83 C 195.5 76.759746 200.50975 71.75 206.75 71.75 z " />
+</svg>

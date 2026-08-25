@@ -126,7 +126,7 @@
       <path
          id="path5139"
          d="M 66.927107,896.43912 A 126.11779,126.11779 0 0 0 61.50221,932.89507 126.11779,126.11779 0 0 0 187.62,1059.0129 126.11779,126.11779 0 0 0 313.7378,932.89507 126.11779,126.11779 0 0 0 308.23785,896.43912 Z"
-         style="fill:#4f8ef1;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:2.80695248px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         style="fill:#607d8b;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:2.80695248px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          inkscape:connector-curvature="0" />
     </clipPath>
   </defs>
@@ -152,7 +152,7 @@
        cy="924.36218"
        cx="128"
        id="path4152-3"
-       style="fill:#0f52ba;fill-opacity:1;stroke:none;stroke-width:10;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.25882353" />
+       style="fill:#263238;fill-opacity:1;stroke:none;stroke-width:10;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.25882353" />
     <g
        id="g977"
        transform="translate(0,10.000015)">
@@ -180,7 +180,7 @@
     </g>
     <path
        inkscape:connector-curvature="0"
-       style="fill:#4f8ef1;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:2.84884405px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="fill:#607d8b;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:2.84884405px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="M 0.211321,917.14638 C 0.073171,919.54717 0.00259,921.95334 0,924.36214 c 0,70.6925 57.307552,127.99996 128,127.99996 70.69245,0 128,-57.30746 128,-127.99996 -0.007,-2.3254 -0.0775,-4.64823 -0.21093,-6.96602 z"
        id="path57-5"
        sodipodi:nodetypes="ccsccc" />
