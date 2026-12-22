@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00a2ed"/><stop offset="1" stop-color="#008fd3"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#006da1"/><stop offset="1" stop-color="#005f8d"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#00314c" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#00466a"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M1064 3777 c-3 -8 -3 -56 -2 -108 l3 -94 1500 0 1500 0 0 105 0 105
+-1498 3 c-1238 2 -1498 0 -1503 -11z"/>
+<path d="M3135 3356 c-188 -46 -315 -224 -303 -421 13 -202 171 -217 362 -36
+280 267 246 532 -59 457z"/>
+<path d="M2503 3279 c-108 -31 -151 -250 -65 -332 107 -103 223 -6 226 188 2
+107 -69 170 -161 144z"/>
+<path d="M2116 3120 c-93 -28 -123 -145 -66 -263 87 -183 200 -145 200 68 0
+146 -50 219 -134 195z"/>
+<path d="M1800 2857 c-94 -47 -83 -188 22 -283 91 -82 145 -48 135 86 -10 145
+-82 235 -157 197z"/>
+<path d="M2545 2660 c-412 -64 -701 -331 -670 -618 43 -403 497 -784 847 -711
+146 31 293 146 368 290 78 150 37 235 -110 233 -144 -2 -208 -45 -229 -153
+-16 -81 -59 -131 -113 -131 -72 0 -188 83 -204 145 -22 88 32 147 294 319 273
+180 356 263 369 374 13 111 -49 193 -176 233 -76 24 -277 34 -376 19z"/></g></g></g></g></svg>

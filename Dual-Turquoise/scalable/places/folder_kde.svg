@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00b1a3"/><stop offset="1" stop-color="#009d91"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00786e"/><stop offset="1" stop-color="#006960"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#003833" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#004e48"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)"><rect x="63" y="54" width="130" height="30" rx="5" fill="#fff" opacity=".55"/><rect x="48" y="69" width="160" height="30" rx="5" fill="#fff" opacity=".8"/><rect x="34" y="85" width="188" height="34" rx="6" fill="#fff"/></g><g filter="url(#lift)" transform="translate(128 177) scale(0.62) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M2518 3940 c-80 -10 -134 -34 -162 -73 -21 -28 -21 -35 -20 -855 0
+-879 1 -905 40 -952 39 -46 74 -51 210 -29 209 34 198 8 204 478 l5 374 287
+-419 c300 -440 309 -450 354 -463 38 -10 241 46 427 118 l28 11 -42 62 c-24
+35 -158 223 -299 418 -141 195 -263 364 -270 376 -12 19 -6 30 62 120 69 90
+369 478 503 649 30 38 51 73 47 76 -18 18 -414 100 -448 93 -56 -10 -72 -30
+-364 -423 -151 -204 -278 -371 -282 -371 -4 0 -8 162 -10 359 -3 345 -4 361
+-24 387 -49 66 -108 81 -246 64z"/>
+<path d="M1715 3459 c-39 -11 -143 -116 -154 -155 -12 -42 2 -78 81 -209 111
+-185 105 -161 58 -268 -22 -51 -44 -98 -48 -105 -5 -7 -79 -27 -165 -46 -211
+-44 -247 -80 -234 -229 9 -100 46 -133 180 -162 45 -10 110 -26 144 -36 l61
+-19 28 -73 c15 -39 37 -92 50 -117 l22 -46 -89 -139 c-128 -199 -131 -227 -37
+-322 95 -96 120 -94 324 29 l140 85 112 -50 c128 -57 110 -28 157 -247 37
+-173 56 -198 162 -207 145 -13 177 20 228 229 20 84 38 160 41 169 2 9 23 22
+47 28 23 7 75 28 116 47 l75 34 136 -90 c197 -130 221 -133 322 -33 64 63 82
+104 67 156 -13 46 -73 123 -117 151 -40 25 -113 112 -171 204 -41 64 -45 64
+-79 5 -75 -132 -264 -267 -440 -315 -101 -27 -277 -29 -377 -5 -253 62 -468
+277 -537 536 -59 222 6 505 153 669 64 71 165 155 217 181 l42 21 0 85 c0 46
+-4 86 -10 90 -5 3 -35 -5 -66 -18 l-57 -24 -151 97 c-159 103 -183 113 -231
+99z"/></g></g></g></g></svg>

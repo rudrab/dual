@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9886b"/><stop offset="1" stop-color="#b6775a"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#905439"/><stop offset="1" stop-color="#81462b"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#4b1a00" flood-opacity="0.45"/></filter><clipPath id="pg"><path d="M52 16h104l52 52v164a10 10 0 0 1-10 10H52a10 10 0 0 1-10-10V26a10 10 0 0 1 10-10z"/></clipPath></defs><path d="M52 22h104l52 52v164a10 10 0 0 1-10 10H52a10 10 0 0 1-10-10V32a10 10 0 0 1 10-10z" fill="#652d10"/><g clip-path="url(#pg)"><rect width="256" height="256" fill="url(#gt)"/><rect y="186" width="256" height="70" fill="url(#gb)"/></g><path d="M156 16v42a10 10 0 0 0 10 10h42z" fill="#fff" opacity=".75"/><g filter="url(#lift)" transform="translate(125 108) scale(0.72) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M1293 3909 c-43 -13 -81 -60 -88 -112 -3 -23 -5 -598 -3 -1277 3
+-1368 -2 -1263 65 -1307 41 -27 425 -27 466 0 44 29 62 65 62 127 0 105 -45
+142 -176 148 l-89 4 0 1063 0 1063 89 4 c131 6 176 43 176 148 0 62 -18 98
+-62 127 -31 21 -380 30 -440 12z"/>
+<path d="M3426 3910 c-125 -39 -124 -245 2 -280 20 -5 70 -10 110 -10 l72 0 0
+-1064 0 -1064 -94 -4 c-136 -6 -181 -42 -181 -148 0 -62 18 -98 62 -127 41
+-27 425 -27 466 0 67 44 62 -66 62 1342 0 1407 5 1298 -62 1342 -31 20 -381
+30 -437 13z"/>
+<path d="M1993 3339 c-124 -37 -121 -264 5 -299 20 -5 117 -10 214 -10 l177 0
+3 -688 c3 -758 0 -716 65 -759 38 -25 158 -25 196 0 65 43 62 1 65 758 l3 688
+197 3 c169 3 202 6 225 21 87 57 87 217 0 274 -25 17 -70 18 -573 20 -314 1
+-558 -2 -577 -8z"/></g></g></g></g><text x="125" y="222" text-anchor="middle" font-family="Inter, Cantarell, sans-serif" font-weight="800" font-size="30" letter-spacing="1" fill="#fff">TOML</text></svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8c99aa"/><stop offset="1" stop-color="#7a8798"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#576374"/><stop offset="1" stop-color="#495565"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#1e2936" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#323d4c"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)">
+  <g>
+    <g>
+  <path d="M66.363 97.245 V76.657 a10.294 10.294 0 0 1 10.294 -10.294 h20.588" fill="none" stroke="#fff" stroke-width="16.47" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M159.009 66.363 h20.588 a10.294 10.294 0 0 1 10.294 10.294 v20.588" fill="none" stroke="#fff" stroke-width="16.47" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M189.891 159.009 v20.588 a10.294 10.294 0 0 1 -10.294 10.294 h-20.588" fill="none" stroke="#fff" stroke-width="16.47" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M97.245 189.891 H76.657 a10.294 10.294 0 0 1 -10.294 -10.294 v-20.588" fill="none" stroke="#fff" stroke-width="16.47" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="128.127" cy="128.127" r="26.764" fill="#fff" />
+</g>
+  </g>
+</g></svg>

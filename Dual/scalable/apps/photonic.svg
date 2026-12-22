@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7099ce"/><stop offset="1" stop-color="#5f87ba"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3c6393"/><stop offset="1" stop-color="#2e5483"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#00234c" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#143a67"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M1443 3846 c-286 -94 -325 -484 -61 -627 59 -32 69 -34 158 -34 146
+0 247 60 307 184 37 75 40 210 6 283 -71 154 -260 243 -410 194z"/>
+<path d="M2436 3801 c-4 -5 25 -35 64 -66 130 -104 140 -122 121 -220 -9 -46
+-10 -67 -1 -86 10 -22 8 -31 -13 -62 -16 -24 -29 -64 -37 -110 -23 -145 -50
+-190 -180 -302 -145 -125 -179 -170 -342 -452 -64 -111 -75 -151 -58 -213 10
+-37 9 -49 -9 -89 -11 -26 -25 -78 -31 -116 -19 -112 -20 -115 -36 -115 -20 0
+-22 7 -43 149 -11 68 -24 128 -29 133 -13 13 -32 1 -32 -20 -1 -9 -10 -42 -21
+-72 -11 -30 -24 -81 -29 -114 -6 -45 -15 -65 -39 -90 -37 -38 -51 -80 -52
+-156 -1 -115 -53 -176 -73 -85 -14 66 -16 69 -27 58 -6 -6 -23 -46 -38 -89
+l-26 -79 -136 -5 c-191 -7 -224 -32 -224 -170 0 -120 33 -154 161 -171 227
+-28 2486 -19 2586 11 133 39 124 269 -12 296 -25 5 -28 12 -40 77 -22 125 -43
+149 -56 66 -7 -43 -32 -64 -63 -54 -22 7 -31 44 -31 124 0 75 -14 119 -50 156
+-24 25 -33 49 -52 140 -26 126 -44 142 -64 60 -7 -27 -22 -70 -33 -95 -11 -25
+-22 -53 -25 -62 -3 -10 -10 -18 -15 -18 -10 0 -12 7 -30 148 -6 46 -18 96 -27
+111 -14 24 -15 36 -6 74 15 57 6 84 -86 282 -78 165 -56 139 -339 405 -121
+113 -144 159 -141 273 2 66 -1 88 -15 108 -66 92 -71 103 -75 174 -2 47 3 95
+16 145 23 88 20 101 -18 65 l-29 -28 -3 44 c-3 42 -5 44 -36 47 -26 3 -34 -1
+-42 -22 l-9 -25 -43 18 c-55 24 -124 36 -132 22z"/></g></g></g></g></svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ef6856"/><stop offset="1" stop-color="#d95443"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ad291c"/><stop offset="1" stop-color="#9a1106"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#520200" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#730400"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)"><!-- rounded r=6 -->
+<defs>
+<mask id="wing-spots">
+  <rect width="256" height="256" fill="#fff"/>
+  
+<circle cx="96" cy="121" r="8.5" fill="#000"/>
+<circle cx="160" cy="121" r="8.5" fill="#000"/>
+<circle cx="84" cy="153" r="8.5" fill="#000"/>
+<circle cx="172" cy="153" r="8.5" fill="#000"/>
+<circle cx="102" cy="181" r="7.5" fill="#000"/>
+<circle cx="154" cy="181" r="7.5" fill="#000"/>
+
+</mask>
+</defs>
+<g fill="#fff">
+  <g mask="url(#wing-spots)">
+    <path d="M 123 93 C 88 93 68 119 68 149 C 68 181 88 205 123 205 Z"/>
+    <path d="M 133 93 C 168 93 188 119 188 149 C 188 181 168 205 133 205 Z"/>
+  </g>
+  <path d="M 98 87 C 98 69 158 69 158 87 Z"/>
+  
+<path d="M 116 73 C 112 59 100 55 92 59" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="90" cy="59" r="6" fill="#fff"/>
+<path d="M 140 73 C 144 59 156 55 164 59" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="166" cy="59" r="6" fill="#fff"/>
+
+</g>
+</g></svg>

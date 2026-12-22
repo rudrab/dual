@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d5aa00"/><stop offset="1" stop-color="#cb9b00"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b57e00"/><stop offset="1" stop-color="#ab7300"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#864e00" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#985f00"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)"><!-- hand-drawn (tools/hand.py) -->
+<defs>
+  <mask id="sep44">
+    <rect width="256" height="256" fill="#fff"/>
+    <circle cx="128" cy="152" r="12" fill="#000"/>
+    <rect x="122" y="152" width="12" height="22" rx="4" fill="#000"/>
+  </mask>
+</defs>
+<g fill="#fff" mask="url(#sep44)">
+  <path d="M94 128 V99 A34 34 0 0 1 162 99 V128" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="74" y="121" width="108" height="78" rx="18"/>
+</g>
+</g></svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e49a00"/><stop offset="1" stop-color="#d58c00"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b97000"/><stop offset="1" stop-color="#ad6500"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#814100" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#965200"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M2208 3816 c-194 -111 -480 -275 -635 -365 l-283 -163 0 -727 c0
+-681 1 -729 18 -743 36 -31 1240 -718 1258 -718 11 0 121 62 759 428 264 151
+488 282 498 290 16 14 17 62 17 742 l0 728 -177 102 c-249 143 -976 560 -1045
+598 l-56 31 -354 -203z m950 -356 l482 -275 -3 -630 -2 -629 -475 -273 c-261
+-150 -502 -287 -536 -305 l-61 -32 -129 72 c-71 39 -311 176 -534 305 l-405
+233 -2 629 -3 630 83 46 c45 26 286 164 536 307 l453 261 57 -32 c32 -18 274
+-156 539 -307z"/>
+<path d="M2549 3469 c-34 -60 -39 -73 -28 -84 25 -25 769 -455 787 -455 21 0
+102 144 89 157 -21 21 -776 453 -791 453 -9 0 -34 -32 -57 -71z"/>
+<path d="M1685 3018 c-3 -7 -4 -220 -3 -473 l3 -460 90 0 90 0 0 470 0 470
+-88 3 c-64 2 -89 -1 -92 -10z"/>
+<path d="M3170 2109 c-335 -191 -639 -371 -650 -384 -10 -12 -5 -26 24 -73 55
+-90 54 -90 133 -46 178 99 709 407 720 418 14 13 -64 149 -88 154 -8 1 -70
+-30 -139 -69z"/></g></g></g></g></svg>

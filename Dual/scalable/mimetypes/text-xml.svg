@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#69b037"/><stop offset="1" stop-color="#569d1d"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3c7700"/><stop offset="1" stop-color="#336800"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#183700" flood-opacity="0.45"/></filter><clipPath id="pg"><path d="M52 16h104l52 52v164a10 10 0 0 1-10 10H52a10 10 0 0 1-10-10V26a10 10 0 0 1 10-10z"/></clipPath></defs><path d="M52 22h104l52 52v164a10 10 0 0 1-10 10H52a10 10 0 0 1-10-10V32a10 10 0 0 1 10-10z" fill="#254d00"/><g clip-path="url(#pg)"><rect width="256" height="256" fill="url(#gt)"/><rect y="186" width="256" height="70" fill="url(#gb)"/></g><path d="M156 16v42a10 10 0 0 0 10 10h42z" fill="#fff" opacity=".75"/><g filter="url(#lift)" transform="translate(125 108) scale(0.72) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M2746 3309 c-73 -20 -62 5 -311 -741 -185 -552 -212 -643 -204 -670
+26 -91 136 -122 205 -57 18 16 79 190 244 683 201 603 219 664 210 697 -18 64
+-84 104 -144 88z"/>
+<path d="M1918 3225 c-53 -18 -789 -579 -809 -617 -14 -26 -14 -80 0 -106 19
+-36 787 -618 822 -624 87 -14 162 70 138 155 -12 43 -34 63 -294 262 -351 269
+-337 257 -317 277 9 9 118 93 242 188 339 258 357 274 369 315 26 95 -60 182
+-151 150z"/>
+<path d="M3136 3230 c-96 -29 -120 -150 -43 -217 19 -15 143 -112 278 -215
+134 -103 259 -200 278 -215 l34 -29 -253 -194 c-355 -273 -367 -284 -379 -325
+-26 -95 60 -182 150 -151 34 12 107 65 566 418 243 187 255 199 255 255 0 62
+19 46 -540 472 -200 152 -315 229 -317 210 0 0 -13 -5 -29 -9z"/></g></g></g></g><text x="125" y="222" text-anchor="middle" font-family="Inter, Cantarell, sans-serif" font-weight="800" font-size="30" letter-spacing="1" fill="#fff">XML</text></svg>

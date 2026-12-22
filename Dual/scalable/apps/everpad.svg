@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#69b037"/><stop offset="1" stop-color="#569d1d"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3c7700"/><stop offset="1" stop-color="#336800"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#183700" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#254d00"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M1422 3775 c-82 -18 -146 -60 -226 -147 -76 -81 -101 -129 -115 -218
+-14 -83 -15 -1583 -1 -1698 5 -45 18 -103 29 -128 25 -56 146 -179 216 -220
+l50 -29 320 -6 c563 -12 1786 -10 1830 2 48 14 164 126 220 213 70 109 68 96
+72 656 4 493 0 609 -23 617 -22 7 -273 -246 -283 -286 -5 -20 -12 -164 -16
+-321 -10 -451 -23 -521 -100 -550 -55 -21 -1838 -23 -1896 -2 -52 18 -77 50
+-89 112 -15 80 -25 1209 -12 1410 15 228 25 249 130 271 26 5 371 14 772 19
+459 6 738 13 762 20 21 6 50 26 68 48 18 20 73 79 123 130 71 73 88 95 78 105
+-19 19 -1823 22 -1909 2z"/>
+<path d="M3713 3779 c-45 -13 -161 -123 -171 -163 -16 -58 1 -85 130 -209 169
+-161 206 -168 311 -59 112 119 99 213 -52 355 -87 82 -137 99 -218 76z"/>
+<path d="M3305 3379 c-21 -6 -183 -162 -546 -526 l-517 -518 -35 -110 c-88
+-275 -118 -376 -112 -385 11 -18 39 -11 291 71 l249 81 503 501 c373 373 505
+510 511 535 17 59 -1 89 -131 220 -128 127 -158 145 -213 131z"/></g></g></g></g></svg>

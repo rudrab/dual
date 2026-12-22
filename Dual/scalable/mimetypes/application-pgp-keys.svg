@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9b9a85"/><stop offset="1" stop-color="#898874"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#676552"/><stop offset="1" stop-color="#595844"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#2c2b19" flood-opacity="0.45"/></filter><clipPath id="pg"><path d="M52 16h104l52 52v164a10 10 0 0 1-10 10H52a10 10 0 0 1-10-10V26a10 10 0 0 1 10-10z"/></clipPath></defs><path d="M52 22h104l52 52v164a10 10 0 0 1-10 10H52a10 10 0 0 1-10-10V32a10 10 0 0 1 10-10z" fill="#403f2d"/><g clip-path="url(#pg)"><rect width="256" height="256" fill="url(#gt)"/><rect y="186" width="256" height="70" fill="url(#gb)"/></g><path d="M156 16v42a10 10 0 0 0 10 10h42z" fill="#fff" opacity=".75"/><g filter="url(#lift)" transform="translate(125 108) scale(0.72) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M1407 3910 c-99 -8 -121 -19 -174 -89 l-33 -43 0 -1116 c1 -1347 3
+-1403 73 -1438 57 -30 298 -37 1292 -37 1042 0 1259 7 1304 40 58 44 56 -13
+59 1328 l2 1230 -38 50 c-63 84 18 78 -1267 81 -621 1 -1170 -2 -1218 -6z
+m2313 -1365 l0 -1165 -1155 0 -1155 0 0 1165 0 1165 1155 0 1155 0 0 -1165z"/>
+<path d="M2460 3649 c-177 -30 -369 -206 -416 -383 -18 -65 -18 -226 0 -291
+30 -113 130 -255 224 -317 l22 -15 -53 -144 c-30 -79 -104 -265 -165 -414
+-196 -479 -205 -513 -140 -582 39 -41 74 -44 610 -55 571 -12 593 -11 643 33
+79 70 70 115 -107 564 -72 182 -153 391 -180 465 l-49 135 33 25 c166 124 247
+320 219 533 -39 294 -330 497 -641 446z m245 -223 c150 -69 231 -230 191 -384
+-26 -101 -83 -172 -194 -242 -113 -70 -124 -24 221 -920 41 -107 78 -204 81
+-215 6 -20 3 -21 -439 -20 -245 0 -445 3 -445 7 0 3 74 190 164 415 271 677
+269 665 137 742 -74 44 -128 97 -163 163 -36 67 -34 223 4 294 86 163 281 234
+443 160z"/></g></g></g></g><text x="125" y="222" text-anchor="middle" font-family="Inter, Cantarell, sans-serif" font-weight="800" font-size="30" letter-spacing="1" fill="#fff">KEYS</text></svg>

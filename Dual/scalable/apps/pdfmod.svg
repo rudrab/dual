@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7099ce"/><stop offset="1" stop-color="#5f87ba"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3c6393"/><stop offset="1" stop-color="#2e5483"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#00234c" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#143a67"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M1701 4012 c-43 -85 -72 -260 -73 -442 0 -209 24 -288 163 -523 91
+-153 318 -504 458 -706 58 -84 114 -168 125 -185 64 -107 385 -554 512 -712
+318 -397 577 -474 809 -240 184 184 158 433 -68 672 -204 216 -388 257 -617
+139 -163 -85 -184 -59 -305 371 -75 264 -101 329 -202 496 -169 282 -614 960
+-647 987 -9 8 -16 18 -16 23 0 10 -107 158 -115 158 -2 0 -13 -17 -24 -38z
+m959 -1819 c65 -58 41 -163 -42 -190 -82 -27 -141 33 -117 120 24 92 98 124
+159 70z m657 -324 c129 -48 298 -266 298 -384 0 -103 -98 -209 -193 -209 -90
+1 -226 98 -309 222 -149 222 -21 454 204 371z"/>
+<path d="M3406 3926 c-31 -42 -56 -79 -56 -84 0 -5 -7 -15 -15 -22 -26 -22
+-339 -476 -479 -696 -112 -177 -111 -151 -21 -426 81 -247 93 -279 111 -285
+13 -4 66 46 97 92 12 18 42 59 67 91 95 125 310 457 354 546 57 114 82 213 91
+349 13 190 -36 491 -81 506 -6 2 -36 -30 -68 -71z"/>
+<path d="M1778 2061 c-125 -49 -307 -213 -389 -351 -121 -203 -103 -345 64
+-511 111 -110 140 -122 280 -117 127 4 166 19 288 109 125 92 385 391 414 477
+19 55 -13 125 -104 225 -27 30 -110 77 -136 77 -8 0 -15 3 -15 8 0 11 -94 61
+-156 82 -74 26 -182 26 -246 1z m237 -210 c61 -35 98 -147 76 -229 -25 -90
+-226 -312 -303 -333 -86 -23 -201 12 -237 72 -132 217 245 615 464 490z"/></g></g></g></g></svg>

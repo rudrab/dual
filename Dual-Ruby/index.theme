@@ -1,0 +1,14 @@
+[Icon Theme]
+Name=Dual-Ruby
+Comment=Dual-tone icons: light top, deep bottom, soft material light (Ruby folders)
+Inherits=Dual
+Example=folder
+Hidden=false
+Directories=scalable/places
+
+[scalable/places]
+Context=Places
+Type=Scalable
+Size=128
+MinSize=16
+MaxSize=512

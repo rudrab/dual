@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#81a66d"/><stop offset="1" stop-color="#70945c"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4e713a"/><stop offset="1" stop-color="#40622c"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#163300" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#284812"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)"><!-- rounded r=6 -->
+  <g transform="translate(37.769 43.077) scale(10.61538)">
+    <g fill="#fff">
+  <path d="M 8 2 C 4.6875 2 2 4.6875 2 8 C 2 11.3125 4.6875 14 8 14 C 11.3125 14 14 11.3125 14 8 C 14 4.6875 11.3125 2 8 2 Z M 7.949219 6 C 7.96875 6 7.984375 6 8 6 C 9.105469 6 10 6.894531 10 8 C 10 9.105469 9.105469 10 8 10 C 6.894531 10 6 9.105469 6 8 C 6 6.914062 6.867188 6.027344 7.949219 6 Z"/>
+  <path d="M 13.46875 12 C 12.332031 13.273438 10.707031 14 9 14 L 15 14 L 15 12 Z M 9 14 C 8.664062 14 8.332031 13.972656 8 13.917969 L 8 14 Z"/>
+</g>
+  </g>
+</g></svg>

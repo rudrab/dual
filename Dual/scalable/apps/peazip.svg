@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#94ae00"/><stop offset="1" stop-color="#859d00"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a7c00"/><stop offset="1" stop-color="#5f6e00"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#394200" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#4b5700"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)">
+<g fill="#fff">
+  <path d="M 58 126 C 72 166 106 186 148 182 C 174 180 192 166 196 142 C 180 158 152 166 124 162 C 92 158 72 144 58 126 Z" stroke="#fff" stroke-width="10" stroke-linejoin="round"/>
+  <circle cx="92" cy="144" r="13"/>
+  <circle cx="124" cy="146" r="13"/>
+  <circle cx="156" cy="140" r="13"/>
+  <g opacity="0.80">
+    <rect x="74" y="106" width="10" height="14" rx="4"/>
+    <rect x="90" y="102" width="10" height="14" rx="4"/>
+    <rect x="106" y="100" width="10" height="14" rx="4"/>
+    <rect x="122" y="100" width="10" height="14" rx="4"/>
+    <rect x="138" y="102" width="10" height="14" rx="4"/>
+    <rect x="154" y="106" width="10" height="14" rx="4"/>
+  </g>
+  <rect x="168" y="108" width="14" height="22" rx="6"/>
+</g>
+</g></svg>

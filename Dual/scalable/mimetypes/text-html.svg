@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ec7030"/><stop offset="1" stop-color="#d65d14"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a54200"/><stop offset="1" stop-color="#913a00"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#511d00" flood-opacity="0.45"/></filter><clipPath id="pg"><path d="M52 16h104l52 52v164a10 10 0 0 1-10 10H52a10 10 0 0 1-10-10V26a10 10 0 0 1 10-10z"/></clipPath></defs><path d="M52 22h104l52 52v164a10 10 0 0 1-10 10H52a10 10 0 0 1-10-10V32a10 10 0 0 1 10-10z" fill="#6f2a00"/><g clip-path="url(#pg)"><rect width="256" height="256" fill="url(#gt)"/><rect y="186" width="256" height="70" fill="url(#gb)"/></g><path d="M156 16v42a10 10 0 0 0 10 10h42z" fill="#fff" opacity=".75"/><g filter="url(#lift)" transform="translate(125 108) scale(0.72) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M2430 3914 c-289 -37 -543 -146 -748 -323 -131 -112 -132 -102 58
+-448 84 -153 159 -285 166 -294 8 -8 14 -19 14 -24 0 -4 21 -46 46 -92 38 -69
+48 -82 60 -72 8 6 14 18 14 26 0 32 55 151 97 211 51 72 138 141 233 184 l65
+30 670 10 c369 5 676 11 683 13 18 7 -31 96 -115 210 -215 289 -519 485 -856
+550 -81 16 -319 27 -387 19z"/>
+<path d="M1429 3304 c-446 -685 -202 -1593 527 -1965 180 -91 245 -101 305
+-43 48 46 473 694 463 704 -7 7 -32 6 -70 -1 -113 -21 -268 9 -364 71 -88 56
+-158 145 -254 322 -50 89 -173 309 -274 488 -101 179 -199 351 -216 382 -18
+32 -41 70 -52 85 l-20 26 -45 -69z"/>
+<path d="M2907 3014 c-3 -4 18 -33 48 -65 103 -112 150 -252 143 -429 -6 -157
+-6 -157 -413 -795 -301 -471 -319 -501 -310 -515 10 -17 353 -13 443 6 555
+113 977 539 1088 1099 39 192 13 558 -44 634 -51 69 -27 66 -511 69 -240 1
+-440 0 -444 -4z"/>
+<path d="M2459 2996 c-326 -94 -428 -521 -184 -772 80 -81 162 -114 290 -114
+128 0 208 32 292 116 272 272 100 768 -272 781 -45 1 -100 -3 -126 -11z"/></g></g></g></g><text x="125" y="222" text-anchor="middle" font-family="Inter, Cantarell, sans-serif" font-weight="800" font-size="30" letter-spacing="1" fill="#fff">HTML</text></svg>

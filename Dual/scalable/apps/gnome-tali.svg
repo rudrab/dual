@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ef6856"/><stop offset="1" stop-color="#d95443"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ad291c"/><stop offset="1" stop-color="#9a1106"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#520200" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#730400"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M1453 3906 c-147 -48 -238 -178 -238 -341 0 -111 28 -177 105 -249
+78 -73 126 -91 245 -91 119 0 171 20 247 96 79 79 93 116 93 244 0 165 -50
+250 -190 323 -61 31 -193 40 -262 18z"/>
+<path d="M3470 3911 c-90 -29 -179 -103 -222 -183 -38 -71 -34 -253 6 -326 35
+-63 86 -111 158 -149 72 -38 225 -41 300 -6 266 123 273 511 10 640 -59 29
+-197 42 -252 24z"/>
+<path d="M2463 2896 c-160 -52 -248 -174 -248 -341 0 -109 20 -159 92 -236
+211 -226 582 -97 610 211 22 236 -231 439 -454 366z"/>
+<path d="M1479 1886 c-170 -47 -264 -169 -264 -341 0 -145 60 -247 187 -316
+59 -32 69 -34 158 -34 149 0 259 66 321 190 35 72 36 248 1 313 -81 152 -249
+230 -403 188z"/>
+<path d="M3480 1886 c-266 -74 -356 -401 -164 -593 72 -72 140 -98 254 -98 89
+0 99 2 158 34 221 120 256 404 70 576 -90 83 -204 112 -318 81z"/></g></g></g></g></svg>

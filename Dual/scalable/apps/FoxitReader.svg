@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cb9467"/><stop offset="1" stop-color="#ba8457"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#996439"/><stop offset="1" stop-color="#8b572c"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#5f2e00" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#723f13"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M2620 3899 c-689 -87 -1247 -602 -1396 -1289 -31 -140 -26 -464 9
+-590 165 -604 701 -908 1397 -793 490 80 846 386 987 848 70 230 12 631 -100
+695 -52 29 -75 -30 -77 -195 l-1 -80 -25 30 c-14 17 -59 72 -100 123 -41 51
+-79 90 -83 87 -5 -2 -19 -46 -31 -97 -74 -304 -257 -455 -573 -475 -54 -3 -99
+-9 -102 -12 -4 -7 168 -153 188 -160 7 -2 26 -15 44 -28 43 -33 118 -60 200
+-73 105 -16 113 -19 113 -40 0 -106 -380 -222 -592 -181 -154 31 -330 170
+-426 339 -232 408 105 1001 663 1168 77 23 110 27 225 28 171 1 232 -16 380
+-109 133 -83 170 -93 170 -46 0 87 -219 320 -448 476 -41 27 -68 51 -62 53 18
+6 248 -48 340 -80 47 -16 94 -32 105 -35 11 -4 22 -9 25 -12 3 -3 37 -27 75
+-53 70 -47 152 -127 314 -306 101 -112 117 -111 76 5 -123 349 -303 558 -600
+699 -198 94 -460 133 -695 103z"/></g></g></g></g></svg>

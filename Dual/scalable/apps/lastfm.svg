@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ef6856"/><stop offset="1" stop-color="#d95443"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ad291c"/><stop offset="1" stop-color="#9a1106"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#520200" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#730400"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M1846 3459 c-754 -116 -1062 -981 -547 -1531 330 -352 898 -373 1257
+-46 84 77 87 106 29 253 -41 103 -44 105 -95 44 -93 -111 -227 -212 -324 -246
+-74 -26 -358 -26 -433 0 -145 51 -296 190 -373 346 -65 131 -65 428 1 557 207
+409 725 501 1040 185 99 -100 118 -133 284 -506 287 -643 387 -783 588 -830
+79 -18 130 -9 166 29 l23 25 25 -29 c91 -108 398 16 523 210 52 81 72 160 72
+280 0 268 -98 370 -498 518 -295 109 -344 147 -344 264 0 138 62 213 193 232
+79 12 132 -2 212 -55 91 -61 126 -64 205 -16 79 47 78 63 -8 147 -115 114
+-254 168 -402 156 -291 -21 -480 -247 -440 -526 28 -197 145 -301 490 -435
+294 -114 340 -153 340 -284 -1 -152 -80 -246 -249 -293 -37 -10 -76 -28 -90
+-42 l-24 -24 -23 28 c-17 19 -46 35 -95 50 -125 38 -186 130 -379 575 -262
+604 -363 752 -594 866 -166 82 -381 122 -530 98z"/></g></g></g></g></svg>

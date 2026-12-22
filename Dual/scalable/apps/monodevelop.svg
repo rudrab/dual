@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#908ecb"/><stop offset="1" stop-color="#7d7bb7"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b5790"/><stop offset="1" stop-color="#4d4980"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#1f174a" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#342f64"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M2350 4020 c-429 -92 -824 -446 -963 -863 -52 -154 -62 -232 -62
+-487 0 -460 77 -767 340 -1356 116 -260 115 -259 432 -128 195 80 222 105 213
+189 -1 11 -52 110 -113 220 -324 583 -414 822 -424 1120 -10 289 57 478 236
+668 181 192 359 263 636 254 433 -14 792 -287 869 -659 39 -191 -15 -388 -149
+-535 -52 -58 -171 -133 -211 -133 -7 0 -29 -14 -49 -31 -83 -74 -57 -201 47
+-230 93 -25 319 87 436 216 202 221 284 620 190 925 -163 529 -883 947 -1428
+830z"/>
+<path d="M2591 3275 c-149 -34 -287 -128 -346 -236 -109 -202 -55 -533 124
+-746 60 -72 180 -169 221 -180 14 -3 27 -10 30 -14 9 -13 117 -58 124 -52 10
+10 7 195 -5 235 -6 24 -23 48 -46 65 -98 75 -154 138 -193 218 -106 216 -52
+433 130 523 53 26 61 27 220 27 l165 0 3 32 c10 101 -230 173 -427 128z"/></g></g></g></g></svg>

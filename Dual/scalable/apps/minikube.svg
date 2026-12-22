@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00abd7"/><stop offset="1" stop-color="#0098c0"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#007493"/><stop offset="1" stop-color="#006681"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#003545" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#004c62"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)">
+<!-- rounded r=6 -->
+<g fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M 126.7 60.0 L 121.2 61.2 L 76.3 82.7 C 72.8 84.3 70.3 87.4 69.4 91.3 L 58.3 139.4 C 57.4 143.2 58.3 147.1 60.8 150.2 L 91.8 188.8 C 94.2 191.8 97.9 193.5 101.7 193.5 L 151.4 193.5 C 155.2 193.5 158.8 191.8 161.2 188.8 L 192.3 150.2 C 194.7 147.2 195.6 143.2 194.7 139.4 L 183.7 91.3 C 182.8 87.4 180.3 84.3 176.7 82.7 L 132.1 61.2 C 130.4 60.4 128.5 60.0 126.7 60.0 Z"/>
+</g>
+<g fill="#fff">
+  <path d="M 100.7 178.4 C 102.3 180.4 104.7 181.5 107.2 181.5 L 146.2 181.5 C 148.7 181.5 151.1 180.3 152.6 178.4 L 176.4 148.4 C 177.1 147.5 177.0 145.7 177.0 144.1 L 177.0 102.3 L 125.9 131.7 L 74.9 102.3 L 74.9 144.1 C 74.9 145.7 75.4 147.2 76.5 148.5 L 100.7 178.4 Z" opacity="0.8"/>
+  <polygon points="126 132 177 102 126 73 75 102"/>
+  <circle cx="126" cy="154" r="8"/>
+</g>
+</g></svg>

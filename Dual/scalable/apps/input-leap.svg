@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00b59f"/><stop offset="1" stop-color="#00a18d"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#007b6c"/><stop offset="1" stop-color="#006c5e"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#003931" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#005146"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)">
+<!-- hand-drawn (tools/hand.py) -->
+<g stroke-linejoin="round">
+  <rect x="56" y="88" width="74" height="58" rx="8" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M86 146v10h14v-10 M78 156h30" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <g opacity="0.8">
+    <rect x="126" y="110" width="74" height="58" rx="8" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+    <path d="M156 168v10h14v-10 M148 178h30" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M93 116C93 68, 163 68, 163 130" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-dasharray="14 10"/>
+  <polygon points="163,130 180,147 172,150 180,166 170,171 162,155 155,162" fill="#fff" stroke-width="0"/>
+</g>
+</g></svg>

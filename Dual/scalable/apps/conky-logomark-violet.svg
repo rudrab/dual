@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9e89c5"/><stop offset="1" stop-color="#8b77b1"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#68538b"/><stop offset="1" stop-color="#59457b"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#291446" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#402b5f"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M1635 3851 c-209 -61 -366 -213 -442 -426 l-28 -80 0 -500 c0 -489 1
+-502 22 -570 66 -208 264 -392 473 -440 59 -13 145 -18 398 -22 l322 -6 0 -43
+c0 -42 -1 -43 -42 -54 -99 -26 -288 -149 -326 -212 -109 -180 114 -341 280
+-201 159 133 369 132 535 -4 150 -123 342 -16 294 164 -21 77 -163 186 -315
+243 -71 26 -71 26 -74 66 l-3 41 348 7 c265 5 361 11 403 22 174 49 346 190
+419 345 120 252 74 453 -104 453 -98 0 -145 -47 -170 -168 -22 -110 -50 -168
+-104 -219 -93 -87 -37 -82 -966 -82 l-820 1 -45 23 c-70 36 -137 107 -161 170
+-28 75 -33 211 -21 622 10 379 12 391 94 464 85 77 84 77 547 88 252 5 578 5
+831 0 l418 -9 55 -28 c96 -47 146 -122 167 -250 22 -141 105 -214 211 -186 96
+26 147 110 134 224 -32 272 -199 476 -463 565 -88 30 -1766 32 -1867 2z"/></g></g></g></g></svg>

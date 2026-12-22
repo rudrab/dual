@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00b59f"/><stop offset="1" stop-color="#00a18d"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#007b6c"/><stop offset="1" stop-color="#006c5e"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#003931" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#005146"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)"><!-- rounded r=6 -->
+<defs><mask id="sep22"><rect x="-10000" y="-10000" width="20000" height="20000" fill="#fff" /><g><circle cx="80" cy="106" r="6" fill="#000" stroke="none" />
+
+  
+  </g></mask><mask id="sep23"><rect x="-10000" y="-10000" width="20000" height="20000" fill="#fff" /><g><circle cx="128" cy="86" r="6" fill="#000" stroke="none" />
+
+  
+  </g></mask><mask id="sep24"><rect x="-10000" y="-10000" width="20000" height="20000" fill="#fff" /><g><circle cx="176" cy="138" r="6" fill="#000" stroke="none" />
+</g></mask></defs><g fill="#fff">
+  
+  <g mask="url(#sep24)"><g mask="url(#sep23)"><g mask="url(#sep22)"><rect x="74" y="70" width="12" height="116" rx="6" opacity="0.55" />
+  
+  <rect x="122" y="60" width="12" height="136" rx="6" opacity="0.55" />
+  
+  <rect x="170" y="70" width="12" height="116" rx="6" opacity="0.55" />
+
+  
+  <circle cx="80" cy="106" r="16" opacity="1.0" />
+  </g><circle cx="128" cy="86" r="16" opacity="1.0" />
+  </g><circle cx="176" cy="138" r="16" opacity="1.0" />
+  </g></g>
+</g></svg>

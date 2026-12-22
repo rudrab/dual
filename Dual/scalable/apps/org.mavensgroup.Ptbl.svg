@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 128 128"
+   width="128"
+   height="128"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg">
+  <style
+     id="style1">
+    :root, svg {
+      color: #24292f;
+    }
+    .primary {
+      fill: currentColor;
+    }
+    .secondary {
+      fill: currentColor;
+      opacity: 0.65;
+    }
+    .tertiary {
+      fill: currentColor;
+      opacity: 0.85;
+    }
+    .stroke-primary {
+      stroke: currentColor;
+      fill: none;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root, svg {
+        color: #ffffff;
+      }
+      .secondary {
+        opacity: 0.70;
+      }
+      .tertiary {
+        opacity: 0.88;
+      }
+    }
+  </style>
+  <circle
+     style="fill:#ffffff;fill-opacity:1"
+     id="disc"
+     cx="64"
+     cy="64"
+     r="64" />
+  <!-- Ptbl: Stepped Periodic Table (Squarish 90x90, scaled .85 so its corners clear the disc rim); s and d blocks primary, p and f blocks secondary -->
+  <g
+     id="ptbl"
+     transform="translate(64 64) scale(.85) translate(-64 -64)">
+    <path class="primary" d="M 19,19 L 31,19 L 31,34 L 43,34 L 43,84 L 19,84 Z" id="s_block" />
+    <path class="secondary" d="M 109,19 L 97,19 L 97,34 L 83,34 L 83,84 L 109,84 Z" id="p_block" />
+    <path class="primary" d="M 47,52 L 79,52 L 79,84 L 47,84 Z" id="d_block" />
+    <path class="secondary" d="M 47,88 L 109,88 L 109,109 L 47,109 Z" id="f_block" />
+  </g>
+</svg>

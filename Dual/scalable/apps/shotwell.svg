@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fb55d"/><stop offset="1" stop-color="#05a14a"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#007a36"/><stop offset="1" stop-color="#006b2e"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#003815" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#004f21"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M2156 3729 c-120 -14 -147 -50 -174 -235 l-17 -119 -56 -3 c-55 -3
+-56 -2 -62 26 -16 82 -79 112 -232 112 -151 0 -213 -28 -234 -106 -6 -23 -14
+-30 -37 -31 -153 -13 -221 -45 -271 -130 l-28 -48 0 -820 0 -820 22 -41 c28
+-52 81 -99 130 -115 47 -16 2341 -25 2585 -11 179 10 212 23 265 104 l28 42 3
+813 c2 558 -1 827 -8 854 -20 72 -103 145 -186 163 -24 5 -33 14 -37 35 -9 42
+-53 89 -95 101 -48 13 -316 13 -364 0 -42 -12 -86 -59 -95 -101 -5 -28 -7 -29
+-70 -29 -42 0 -65 4 -67 13 -2 6 -14 68 -26 137 -39 218 -46 221 -566 219
+-186 -1 -370 -5 -408 -10z m541 -570 c421 -58 729 -493 653 -922 -89 -511
+-654 -808 -1115 -587 -184 88 -301 202 -386 375 -168 342 -72 747 231 980 180
+138 377 187 617 154z"/>
+<path d="M2450 2796 c-315 -88 -427 -487 -204 -726 210 -224 583 -159 716 126
+152 326 -164 697 -512 600z"/></g></g></g></g></svg>

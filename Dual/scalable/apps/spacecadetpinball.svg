@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4295fa"/><stop offset="1" stop-color="#2c81e4"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#005ab2"/><stop offset="1" stop-color="#004e9b"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#002651" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#003974"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)">
+<g fill="#fff">
+  <circle cx="128" cy="74" r="16" opacity="0.80"/>
+  <circle cx="94" cy="106" r="14" opacity="0.80"/>
+  <circle cx="162" cy="106" r="14" opacity="0.80"/>
+  <circle cx="128" cy="74" r="6"/>
+  <circle cx="94" cy="106" r="5"/>
+  <circle cx="162" cy="106" r="5"/>
+  <circle cx="128" cy="136" r="14"/>
+  <path d="M 82 174 C 76 174 72 178 74 184 C 76 190 82 192 88 190 L 118 180 C 122 178 122 172 118 170 Z" stroke-linejoin="round"/>
+  <path d="M 174 174 C 180 174 184 178 182 184 C 180 190 174 192 168 190 L 138 180 C 134 178 134 172 138 170 Z" stroke-linejoin="round"/>
+  <path d="M 66 112 V 162 L 78 172" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+  <path d="M 190 112 V 162 L 178 172" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+</g>
+</g></svg>

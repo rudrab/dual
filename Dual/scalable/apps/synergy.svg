@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#69b037"/><stop offset="1" stop-color="#569d1d"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3c7700"/><stop offset="1" stop-color="#336800"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#183700" flood-opacity="0.45"/></filter><clipPath id="face"><circle cx="128" cy="124" r="122"/></clipPath></defs><circle cx="128" cy="130" r="122" fill="#254d00"/><g clip-path="url(#face)"><rect width="256" height="124" fill="url(#gt)"/><rect y="124" width="256" height="132" fill="url(#gb)"/></g><circle cx="128" cy="124" r="120.5" fill="none" stroke="url(#rim)" stroke-width="3"/><g filter="url(#lift)" transform="translate(128 124) scale(1.0) translate(-128 -128)"><!-- rounded r=6 -->
+  <g transform="translate(45.203 45.203) scale(2.58978)">
+    <g>
+      <defs>
+        <mask id="synergy-core-hole">
+          <rect width="64" height="64" fill="white" />
+          <circle cx="32" cy="32" r="14.5" fill="black" />
+        </mask>
+      </defs>
+      <g mask="url(#synergy-core-hole)">
+        
+        <path fill="#ffffff" d="M 32,5 A 27,27 0 0 1 59,32 H 32 Z" />
+        <path fill="#ffffff" d="M 59,32 54,27 49,32 Z" />
+        
+        <path fill="#ffffff" d="M 32,59 A 27,27 0 0 1 5,32 h 27 z" />
+        <path fill="#ffffff" d="M 5,32 10,37 15,32 Z" />
+        
+        <path fill="#ffffff" opacity="0.8" d="M 32,5 A 27,27 0 0 0 5,32 h 27 z" />
+        <path fill="#ffffff" opacity="0.8" d="M 32,5 27,10 32,15 Z" />
+        
+        <path fill="#ffffff" opacity="0.8" d="M 32,59 A 27,27 0 0 0 59,32 H 32 Z" />
+        <path fill="#ffffff" opacity="0.8" d="M 32,59 37,54 32,49 Z" />
+      </g>
+    </g>
+  </g>
+</g></svg>
