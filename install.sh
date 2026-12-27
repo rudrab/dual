@@ -28,7 +28,8 @@ while [[ $# -gt 0 ]]; do
 done
 
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-THEMES=(Dual Dual-Emerald Dual-Folders Dual-Garnet Dual-Ruby Dual-Sapphire Dual-Turquoise)
+THEMES=(Dual Dual-Emerald Dual-Folders Dual-Garnet Dual-Ruby Dual-Sapphire Dual-Turquoise
+        Dual-Squircle Dual-Squircle-Emerald Dual-Squircle-Folders Dual-Squircle-Garnet Dual-Squircle-Ruby Dual-Squircle-Sapphire Dual-Squircle-Turquoise)
 
 if [[ "$UNINSTALL" -eq 1 ]]; then
     for t in "${THEMES[@]}"; do
@@ -45,10 +46,10 @@ for t in "${THEMES[@]}"; do
     [[ -d "$src" ]] || continue
     rm -rf "${DEST:?}/${t}"
     cp -a "$src" "${DEST}/${t}"
-    if [[ "$t" == "Dual" && "$DESKTOP" != "gnome" ]]; then
-        alt="${DEST}/Dual/index.theme_${DESKTOP}"
+    if [[ ( "$t" == "Dual" || "$t" == "Dual-Squircle" ) && "$DESKTOP" != "gnome" ]]; then
+        alt="${DEST}/${t}/index.theme_${DESKTOP}"
         if [[ -f "$alt" ]]; then
-            cp -f "$alt" "${DEST}/Dual/index.theme"
+            cp -f "$alt" "${DEST}/${t}/index.theme"
         else
             echo "Warning: unknown desktop '${DESKTOP}', keeping default index.theme" >&2
         fi
@@ -59,4 +60,4 @@ for t in "${THEMES[@]}"; do
 done
 
 echo "Installed Dual themes into ${DEST}"
-echo "Enable with: gsettings set org.gnome.desktop.interface icon-theme 'Dual'"
+echo "Enable with: gsettings set org.gnome.desktop.interface icon-theme 'Dual'  (or 'Dual-Squircle')"

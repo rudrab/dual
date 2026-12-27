@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ec7030"/><stop offset="1" stop-color="#d65d14"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a54200"/><stop offset="1" stop-color="#913a00"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#511d00" flood-opacity="0.45"/></filter><clipPath id="pg"><path d="M52 16h104l52 52v164a10 10 0 0 1-10 10H52a10 10 0 0 1-10-10V26a10 10 0 0 1 10-10z"/></clipPath></defs><path d="M52 22h104l52 52v164a10 10 0 0 1-10 10H52a10 10 0 0 1-10-10V32a10 10 0 0 1 10-10z" fill="#6f2a00"/><g clip-path="url(#pg)"><rect width="256" height="256" fill="url(#gt)"/><rect y="186" width="256" height="70" fill="url(#gb)"/></g><path d="M156 16v42a10 10 0 0 0 10 10h42z" fill="#fff" opacity=".75"/><g filter="url(#lift)" transform="translate(125 108) scale(0.72) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M2215 3794 c-586 -61 -906 -148 -1063 -289 -91 -82 -91 -155 1 -243
+132 -125 428 -215 884 -269 213 -25 845 -25 1056 0 644 77 998 236 947 426
+-45 167 -411 298 -1000 356 -147 15 -735 28 -825 19z"/>
+<path d="M1089 3152 c-5 -37 4 -276 12 -306 41 -154 347 -285 809 -345 722
+-95 1416 -44 1863 135 199 80 247 121 266 226 14 79 15 245 1 253 -8 5 -108
+-39 -120 -54 -3 -3 -21 -12 -40 -19 -19 -8 -81 -31 -138 -53 -322 -124 -707
+-176 -1221 -166 -682 13 -1154 112 -1368 286 -35 28 -63 48 -64 43z"/>
+<path d="M1097 2573 c-14 -13 -7 -249 8 -300 86 -288 1109 -466 2054 -357 436
+50 835 202 871 332 10 38 14 294 4 304 -3 3 -28 -9 -56 -28 -27 -19 -56 -34
+-64 -34 -8 0 -14 -4 -14 -9 0 -5 -10 -11 -22 -14 -13 -3 -68 -24 -123 -47
+-274 -114 -617 -164 -1135 -164 -586 0 -1032 63 -1289 180 -41 19 -78 34 -82
+34 -5 0 -18 8 -30 18 -12 9 -36 28 -53 42 -56 46 -63 50 -69 43z"/>
+<path d="M1096 2003 c-10 -11 -6 -256 5 -297 22 -79 125 -163 272 -220 543
+-214 1679 -231 2282 -35 225 72 357 149 374 217 13 52 24 309 14 315 -7 5 -93
+-43 -128 -70 -32 -25 -373 -138 -490 -162 -617 -126 -1610 -78 -2053 100 -42
+17 -90 36 -107 42 -16 7 -32 14 -35 17 -25 25 -129 97 -134 93z"/></g></g></g></g><text x="125" y="222" text-anchor="middle" font-family="Inter, Cantarell, sans-serif" font-weight="800" font-size="30" letter-spacing="1" fill="#fff">SQL</text></svg>

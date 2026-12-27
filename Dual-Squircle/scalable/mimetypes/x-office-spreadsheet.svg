@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#81a66d"/><stop offset="1" stop-color="#70945c"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4e713a"/><stop offset="1" stop-color="#40622c"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#163300" flood-opacity="0.45"/></filter><clipPath id="pg"><path d="M52 16h104l52 52v164a10 10 0 0 1-10 10H52a10 10 0 0 1-10-10V26a10 10 0 0 1 10-10z"/></clipPath></defs><path d="M52 22h104l52 52v164a10 10 0 0 1-10 10H52a10 10 0 0 1-10-10V32a10 10 0 0 1 10-10z" fill="#284812"/><g clip-path="url(#pg)"><rect width="256" height="256" fill="url(#gt)"/><rect y="186" width="256" height="70" fill="url(#gb)"/></g><path d="M156 16v42a10 10 0 0 0 10 10h42z" fill="#fff" opacity=".75"/><g filter="url(#lift)" transform="translate(125 116) scale(0.84) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M1205 3908 c-3 -7 -4 -620 -3 -1363 l3 -1350 1365 0 1365 0 0 1360 0
+1360 -1363 3 c-1085 2 -1364 0 -1367 -10z m885 -418 l0 -250 -352 2 -353 3 -3
+248 -2 247 355 0 355 0 0 -250z m1658 4 l-3 -246 -725 1 c-398 1 -727 4 -730
+7 -3 3 -5 110 -5 237 l0 231 25 7 c14 4 343 7 733 8 l707 1 -2 -246z m-1658
+-639 l0 -205 -355 0 -355 0 0 205 0 205 355 0 355 0 0 -205z m1660 0 l0 -205
+-735 0 -735 0 0 205 0 205 735 0 735 0 0 -205z m-1660 -605 l0 -210 -355 0
+-355 0 0 210 0 210 355 0 355 0 0 -210z m1660 0 l0 -210 -729 0 -729 0 -7 63
+c-3 34 -5 125 -3 202 l3 140 45 6 c25 3 354 7 733 7 l687 2 0 -210z m-1660
+-635 l0 -235 -355 0 -355 0 0 235 0 235 355 0 355 0 0 -235z m1660 0 l0 -235
+-735 0 -735 0 0 235 0 235 735 0 735 0 0 -235z"/></g></g></g></g></svg>

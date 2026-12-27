@@ -50,9 +50,11 @@ sudo ./install.sh --dest /usr/share/icons   # System-wide installation
 | `Dual-Sapphire` | Sapphire blue folder accent |
 | `Dual-Turquoise` | Turquoise teal folder accent |
 | `Dual-Folders` | Classic folder-shaped silhouette instead of circular folders |
+| `Dual-Squircle` | The full icon set on a continuous-curve squircle canvas instead of circles |
+| `Dual-Squircle-*` | The same folder variants for the squircle set (`-Emerald`, `-Garnet`, `-Ruby`, `-Sapphire`, `-Turquoise`, `-Folders`) |
 | `Dual-Cursors` | Matching Graphite, Paper, and Tonal cursors ([download from Releases](https://github.com/rudrab/dual/releases)) |
 
-All `Dual-*` folder variants inherit the main `Dual` theme, so keep `Dual` installed alongside any colour variant.
+All `Dual-*` folder variants inherit the main `Dual` theme, so keep `Dual` installed alongside any colour variant. Likewise, `Dual-Squircle-*` variants need `Dual-Squircle`.
 
 ## Visual Language
 

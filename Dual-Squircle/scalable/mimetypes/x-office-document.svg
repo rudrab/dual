@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#81a66d"/><stop offset="1" stop-color="#70945c"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4e713a"/><stop offset="1" stop-color="#40622c"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#163300" flood-opacity="0.45"/></filter><clipPath id="pg"><path d="M52 16h104l52 52v164a10 10 0 0 1-10 10H52a10 10 0 0 1-10-10V26a10 10 0 0 1 10-10z"/></clipPath></defs><path d="M52 22h104l52 52v164a10 10 0 0 1-10 10H52a10 10 0 0 1-10-10V32a10 10 0 0 1 10-10z" fill="#284812"/><g clip-path="url(#pg)"><rect width="256" height="256" fill="url(#gt)"/><rect y="186" width="256" height="70" fill="url(#gb)"/></g><path d="M156 16v42a10 10 0 0 0 10 10h42z" fill="#fff" opacity=".75"/><g filter="url(#lift)" transform="translate(125 116) scale(0.84) translate(-128 -128)"><!-- rounded r=6 --><g fill="#fff"><g transform="scale(.5)"><g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"><path d="M1044 3747 c-3 -8 -4 -52 -2 -98 l3 -84 695 0 695 0 0 95 0 95 -693
+3 c-572 2 -693 0 -698 -11z"/>
+<path d="M2863 3739 c-43 -13 -81 -60 -88 -112 -3 -23 -5 -238 -3 -477 3 -479
+2 -466 65 -507 25 -17 69 -18 588 -18 618 0 590 -3 632 62 27 42 27 954 0 996
+-42 65 -16 62 -617 64 -314 1 -558 -2 -577 -8z"/>
+<path d="M1044 3307 c-3 -8 -4 -54 -2 -103 l3 -89 695 0 695 0 0 100 0 100
+-693 3 c-570 2 -693 0 -698 -11z"/>
+<path d="M1044 2857 c-3 -8 -4 -52 -2 -98 l3 -84 695 0 695 0 0 95 0 95 -693
+3 c-572 2 -693 0 -698 -11z"/>
+<path d="M1043 2424 c-2 -6 -3 -49 -1 -95 l3 -84 945 -6 c520 -3 1204 -8 1520
+-10 l575 -3 3 97 c2 72 -1 99 -10 102 -30 11 -3031 10 -3035 -1z"/>
+<path d="M1044 1986 c-3 -7 -4 -48 -2 -92 l3 -79 95 -7 c52 -4 736 -9 1520
+-10 l1425 -3 0 90 0 90 -940 6 c-517 4 -1200 9 -1518 13 -470 4 -579 3 -583
+-8z"/>
+<path d="M1045 1538 c-3 -8 -5 -50 -3 -94 l3 -79 840 -6 c462 -3 1146 -8 1520
+-10 l680 -4 0 90 0 90 -105 6 c-58 4 -740 10 -1517 15 -1252 6 -1413 6 -1418
+-8z"/></g></g></g></g></svg>
